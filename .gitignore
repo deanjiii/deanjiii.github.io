@@ -1,0 +1,8 @@
+*.exe 
+*.cpp
+*.c
+*.py
+settings.json 
+./"Codeforce ICC"
+./"Pertemuan_II"
+./"TUGAS DPK"
