@@ -3,6 +3,6 @@
 *.c
 *.py
 settings.json 
-./"Codeforce ICC"
-./"Pertemuan_II"
-./"TUGAS DPK"/*
+Codeforce ICC/
+Pertemuan_II/
+TUGAS DPK/
